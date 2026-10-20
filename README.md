@@ -33,6 +33,36 @@ The product is closed. Its **wallet engine is open**: one `CardConfig` renders b
 
 ---
 
+## 🎟️ Event tech, battle-tested at a business gala
+
+The stack behind a regional business awards: a public vote with **22,765 votes and 136 nominees**, paid tickets, a participant dashboard and the night itself. I split it into four reusable kits, rebuilt with tests and with the production bugs fixed.
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+### 🗳️ [vote-guard](https://github.com/EduardAndreiNiculescu/vote-guard)
+Fraud-resistant public voting. **The database is the referee**: unique vote per account and category, a deadline enforced by RLS against the server clock, trigger-only counters. **Network rate limiting** that reads the trusted end of `X-Forwarded-For` (the left end is spoofable), with keyed HMACs instead of stored IPs. A Python **fraud audit** catches Gmail alias inboxes, `ion1…ion70` account series, throwaway domains and vote bursts, and exports anonymised data. **11 tests**
+
+### 💺 [seating-optimizer](https://github.com/EduardAndreiNiculescu/seating-optimizer)
+Who sits with whom: parties never split, blocks by person or company, mutual wishes, industry mix. Greedy + **2-opt local search**, 48 parties planned in ~40 ms, zero dependencies. **7 tests**
+
+</td>
+<td width="45%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/EduardAndreiNiculescu/seating-optimizer/main/docs/demo-plan.svg" width="100%" alt="Seating plan" />
+<img src="https://raw.githubusercontent.com/EduardAndreiNiculescu/vote-guard/main/docs/chart.svg" width="100%" alt="Vote audit" />
+</td>
+</tr>
+</table>
+
+### 🔐 [passwordless-portal](https://github.com/EduardAndreiNiculescu/passwordless-portal)
+A customer portal that opens **only for people who paid**: OTP and magic links on Supabase Auth, no buyer enumeration, entitlements across tickets, passes and memberships, conflict-safe identity linking, signed invitation links minted at click time, and a **one-click post-checkout login that can't be abused with a leaked order id**. **6 tests**
+
+### ✉️ [drip-automations](https://github.com/EduardAndreiNiculescu/drip-automations)
+Behaviour-triggered e-mail sequences with no workflow tool: a cron plus a unique-keyed log, **claim → send → compensate**. No double sends across overlapping runs, automatic retries, and stale reminders superseded, never sent late. **9 tests**
+
+---
+
 ## 🤖 AI & automation
 
 <table>

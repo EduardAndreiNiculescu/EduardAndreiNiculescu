@@ -35,7 +35,7 @@ The product is closed. Its **wallet engine is open**: one `CardConfig` renders b
 
 ## 🎟️ Event tech, battle-tested at a business gala
 
-The stack behind a regional business awards: a public vote with **22,765 votes and 136 nominees**, paid tickets, a participant dashboard and the night itself. I split it into four reusable kits, rebuilt with tests and with the production bugs fixed.
+The stack behind a regional business awards: a public vote with **136 nominees**, paid tickets, a participant dashboard and the night itself. I split it into four reusable kits, rebuilt with tests and with the production bugs fixed.
 
 <table>
 <tr>
@@ -93,9 +93,6 @@ Finds out what a market complains about, in its own words. It collects Reddit an
 ### 📚 [Book RAG Toolkit](https://github.com/EduardAndreiNiculescu/book-rag-toolkit)
 Structure-aware RAG for long-form books. Sentence-level chunks carry their **section, chapter and page range**, a **dependency-free BM25** search indexes them, and framework prompts (offer design, outreach, virality, persuasion) are filled with the retrieved passages. No vector DB needed.
 `Python` `BM25` `MarkItDown` · **5 tests**
-
-### 🎯 [Ad Creative Lab](https://github.com/EduardAndreiNiculescu/ad-creative-lab)
-Reverse-engineers winning short-form ads (frames + Whisper transcripts) into a **playbook of 10 ad formats**, each with consumer psychology, an image prompt and a motion prompt, plus the ads generated from it for Punctez.
 
 ### 📺 [YouTube Channel Archiver](https://github.com/EduardAndreiNiculescu/youtube-channel-archiver)
 Turns an entire channel into a **Markdown knowledge base**: description, resource links and timestamped transcript per video, an index, and public Google Docs pulled from descriptions. Resumable for 1,000+ video channels.
